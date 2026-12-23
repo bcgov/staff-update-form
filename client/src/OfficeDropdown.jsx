@@ -40,7 +40,7 @@ const officeOptions = [
   { value: '400 Kamloops Regional', label: '400 Kamloops Regional' },
   { value: '403 Kelowna Landmark', label: '403 Kelowna Landmark' },
   { value: '411 Cranbrook (SBC)', label: '411 Cranbrook (SBC)' },
-  { value: '412 Fernie (SBC)', label: '412 Fernie (SBC)' },
+  { value: '412 Sparwood (SBC)', label: '412 Sparwood (SBC)' },
   { value: '413 Golden (SBC)', label: '413 Golden (SBC)' },
   { value: '420 Grand Forks (SBC)', label: '420 Grand Forks (SBC)' },
   { value: '421 Trail', label: '421 Trail' },
